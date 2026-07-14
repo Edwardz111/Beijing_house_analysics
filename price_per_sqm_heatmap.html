@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_155671e4ac59fd0fb92c68c20995d93f {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdn.jsdelivr.net/gh/python-visualization/folium@main/folium/templates/leaflet_heat.min.js"></script>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_155671e4ac59fd0fb92c68c20995d93f" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_155671e4ac59fd0fb92c68c20995d93f = L.map(
+                "map_155671e4ac59fd0fb92c68c20995d93f",
+                {
+                    center: [39.95, 116.38],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 10,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_f0725f245c6b8aa8cb067f9afd037f3c = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_f0725f245c6b8aa8cb067f9afd037f3c.addTo(map_155671e4ac59fd0fb92c68c20995d93f);
+        
+    
+            var heat_map_a8a5c81dc875ea0c71b343a891bda949 = L.heatLayer(
+                [[39.9289, 116.4206, 102534], [39.959, 116.2982, 79749], [40.3179, 116.6344, 23826], [39.9086, 116.6562, 33471]],
+                {
+  "minOpacity": 0.3,
+  "maxZoom": 13,
+  "radius": 50,
+  "blur": 45,
+  "gradient": {
+  0.3: "blue",
+  0.5: "lime",
+  0.7: "orange",
+  1: "red",
+},
+}
+            );
+        
+    
+            heat_map_a8a5c81dc875ea0c71b343a891bda949.addTo(map_155671e4ac59fd0fb92c68c20995d93f);
+        
+    
+            var circle_marker_e53acc07fbec1b6f31004311bc3a9bef = L.circleMarker(
+                [39.9289, 116.4206],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_155671e4ac59fd0fb92c68c20995d93f);
+        
+    
+        var popup_509e0db1c3b7c9a37aaa0cf97de8da76 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_edd0f739759b2cf3ec1c4253b4a6089d = $(`<div id="html_edd0f739759b2cf3ec1c4253b4a6089d" style="width: 100.0%; height: 100.0%;">东城区<br>单价：102,534元/㎡</div>`)[0];
+                popup_509e0db1c3b7c9a37aaa0cf97de8da76.setContent(html_edd0f739759b2cf3ec1c4253b4a6089d);
+            
+        
+
+        circle_marker_e53acc07fbec1b6f31004311bc3a9bef.bindPopup(popup_509e0db1c3b7c9a37aaa0cf97de8da76)
+        ;
+
+        
+    
+    
+            var circle_marker_f31d0c5ab4578ead3210d375a95de29a = L.circleMarker(
+                [39.959, 116.2982],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_155671e4ac59fd0fb92c68c20995d93f);
+        
+    
+        var popup_0370802a13c72aed66af44ecf80f2dc8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f5c2db4758e376c59ceac5036dbb5dae = $(`<div id="html_f5c2db4758e376c59ceac5036dbb5dae" style="width: 100.0%; height: 100.0%;">海淀区<br>单价：79,749元/㎡</div>`)[0];
+                popup_0370802a13c72aed66af44ecf80f2dc8.setContent(html_f5c2db4758e376c59ceac5036dbb5dae);
+            
+        
+
+        circle_marker_f31d0c5ab4578ead3210d375a95de29a.bindPopup(popup_0370802a13c72aed66af44ecf80f2dc8)
+        ;
+
+        
+    
+    
+            var circle_marker_41d21b511982c8aa062110acef111470 = L.circleMarker(
+                [40.3179, 116.6344],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_155671e4ac59fd0fb92c68c20995d93f);
+        
+    
+        var popup_0899ceee7b78c6ac05ec6eb7f6558a6b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3d73098843cb3472e9f8b2386c4522f3 = $(`<div id="html_3d73098843cb3472e9f8b2386c4522f3" style="width: 100.0%; height: 100.0%;">怀柔区<br>单价：23,826元/㎡</div>`)[0];
+                popup_0899ceee7b78c6ac05ec6eb7f6558a6b.setContent(html_3d73098843cb3472e9f8b2386c4522f3);
+            
+        
+
+        circle_marker_41d21b511982c8aa062110acef111470.bindPopup(popup_0899ceee7b78c6ac05ec6eb7f6558a6b)
+        ;
+
+        
+    
+    
+            var circle_marker_bbc959776864fbeecabc96c983480693 = L.circleMarker(
+                [39.9086, 116.6562],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_155671e4ac59fd0fb92c68c20995d93f);
+        
+    
+        var popup_66d42f51a8b280da09b2d0264975119f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_86760d59e11f49f1c201d755c8ff96a3 = $(`<div id="html_86760d59e11f49f1c201d755c8ff96a3" style="width: 100.0%; height: 100.0%;">通州区<br>单价：33,471元/㎡</div>`)[0];
+                popup_66d42f51a8b280da09b2d0264975119f.setContent(html_86760d59e11f49f1c201d755c8ff96a3);
+            
+        
+
+        circle_marker_bbc959776864fbeecabc96c983480693.bindPopup(popup_66d42f51a8b280da09b2d0264975119f)
+        ;
+
+        
+    
+</script>
+</html>
